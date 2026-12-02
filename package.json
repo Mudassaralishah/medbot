@@ -1,0 +1,13 @@
+{
+  "name": "lingsante-medbot",
+  "version": "1.0.0",
+  "description": "Medical information chatbot using inclusionai/lingsante-3.1-air-vl via OpenRouter",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
